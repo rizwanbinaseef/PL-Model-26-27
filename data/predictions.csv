@@ -449,3 +449,33 @@ gameweek,match_id,Kickoff,HomeTeam,AwayTeam,FTR,model,p_home,p_draw,p_away,predi
 15,20261213_Coventry_Aston Villa,2026-12-13 16:30:00,Coventry,Aston Villa,A,bookmaker,0.2529,0.2635,0.4837,A
 15,20261213_Crystal Palace_Man United,2026-12-13 19:00:00,Crystal Palace,Man United,H,bookmaker,0.311,0.2568,0.4322,A
 15,20261214_Hull_Tottenham,2026-12-14 20:00:00,Hull,Tottenham,H,bookmaker,0.211,0.262,0.527,A
+16,20261219_Brentford_Newcastle,2026-12-19 12:30:00,Brentford,Newcastle,A,logreg,0.5975,0.2401,0.1624,H
+16,20261219_Bournemouth_Coventry,2026-12-19 15:00:00,Bournemouth,Coventry,D,logreg,0.7329,0.1683,0.0988,H
+16,20261219_Leeds_Fulham,2026-12-19 15:00:00,Leeds,Fulham,H,logreg,0.5153,0.2642,0.2205,H
+16,20261219_Man City_Hull,2026-12-19 15:00:00,Man City,Hull,H,logreg,0.6806,0.1821,0.1373,H
+16,20261219_Liverpool_Tottenham,2026-12-19 17:30:00,Liverpool,Tottenham,H,logreg,0.5917,0.2277,0.1806,H
+16,20261220_Brighton_Ipswich,2026-12-20 14:00:00,Brighton,Ipswich,H,logreg,0.7162,0.1685,0.1154,H
+16,20261220_Nott'm Forest_Everton,2026-12-20 14:00:00,Nott'm Forest,Everton,H,logreg,0.4515,0.2507,0.2977,H
+16,20261220_Sunderland_Crystal Palace,2026-12-20 14:00:00,Sunderland,Crystal Palace,D,logreg,0.4879,0.2276,0.2845,H
+16,20261220_Arsenal_Man United,2026-12-20 16:30:00,Arsenal,Man United,H,logreg,0.7587,0.1485,0.0929,H
+16,20261221_Chelsea_Aston Villa,2026-12-21 20:00:00,Chelsea,Aston Villa,A,logreg,0.3127,0.2517,0.4356,A
+16,20261219_Brentford_Newcastle,2026-12-19 12:30:00,Brentford,Newcastle,A,xgboost,0.539900004863739,0.2565999925136566,0.20360000431537628,H
+16,20261219_Bournemouth_Coventry,2026-12-19 15:00:00,Bournemouth,Coventry,D,xgboost,0.7318000197410583,0.15469999611377716,0.11349999904632568,H
+16,20261219_Leeds_Fulham,2026-12-19 15:00:00,Leeds,Fulham,H,xgboost,0.4661000072956085,0.29809999465942383,0.23579999804496765,H
+16,20261219_Man City_Hull,2026-12-19 15:00:00,Man City,Hull,H,xgboost,0.6547999978065491,0.1875,0.15770000219345093,H
+16,20261219_Liverpool_Tottenham,2026-12-19 17:30:00,Liverpool,Tottenham,H,xgboost,0.5638999938964844,0.2290000021457672,0.20720000565052032,H
+16,20261220_Brighton_Ipswich,2026-12-20 14:00:00,Brighton,Ipswich,H,xgboost,0.6614000201225281,0.20669999718666077,0.13189999759197235,H
+16,20261220_Nott'm Forest_Everton,2026-12-20 14:00:00,Nott'm Forest,Everton,H,xgboost,0.4268999993801117,0.26910001039505005,0.30410000681877136,H
+16,20261220_Sunderland_Crystal Palace,2026-12-20 14:00:00,Sunderland,Crystal Palace,D,xgboost,0.5357999801635742,0.21459999680519104,0.24959999322891235,H
+16,20261220_Arsenal_Man United,2026-12-20 16:30:00,Arsenal,Man United,H,xgboost,0.683899998664856,0.1979999989271164,0.11800000071525574,H
+16,20261221_Chelsea_Aston Villa,2026-12-21 20:00:00,Chelsea,Aston Villa,A,xgboost,0.3402000069618225,0.23280000686645508,0.4268999993801117,A
+16,20261219_Brentford_Newcastle,2026-12-19 12:30:00,Brentford,Newcastle,A,bookmaker,0.4764,0.2556,0.268,H
+16,20261219_Bournemouth_Coventry,2026-12-19 15:00:00,Bournemouth,Coventry,D,bookmaker,0.6783,0.1882,0.1335,H
+16,20261219_Leeds_Fulham,2026-12-19 15:00:00,Leeds,Fulham,H,bookmaker,0.5019,0.2862,0.2119,H
+16,20261219_Man City_Hull,2026-12-19 15:00:00,Man City,Hull,H,bookmaker,0.7872,0.1298,0.083,H
+16,20261219_Liverpool_Tottenham,2026-12-19 17:30:00,Liverpool,Tottenham,H,bookmaker,0.5208,0.2351,0.2442,H
+16,20261220_Brighton_Ipswich,2026-12-20 14:00:00,Brighton,Ipswich,H,bookmaker,0.7369,0.1621,0.101,H
+16,20261220_Nott'm Forest_Everton,2026-12-20 14:00:00,Nott'm Forest,Everton,H,bookmaker,0.4002,0.2951,0.3047,H
+16,20261220_Sunderland_Crystal Palace,2026-12-20 14:00:00,Sunderland,Crystal Palace,D,bookmaker,0.3681,0.307,0.3249,H
+16,20261220_Arsenal_Man United,2026-12-20 16:30:00,Arsenal,Man United,H,bookmaker,0.6795,0.1772,0.1433,H
+16,20261221_Chelsea_Aston Villa,2026-12-21 20:00:00,Chelsea,Aston Villa,A,bookmaker,0.4688,0.254,0.2772,H
